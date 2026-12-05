@@ -1,0 +1,2 @@
+# bookmarks-storage
+notes, docs and other stuff
